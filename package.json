@@ -70,5 +70,9 @@
     },
     "dependencies": {
         "color-name-list": "^10.27.0"
+    },
+    "overrides": {
+        "esbuild": "^0.28.2",
+        "tmp": "^0.2.7"
     }
 }
